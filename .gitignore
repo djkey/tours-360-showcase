@@ -1,0 +1,14 @@
+# Editor
+.vscode/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# OS junk
+Thumbs.db
+.DS_Store
+tours-360-showcase-hosting.zip
